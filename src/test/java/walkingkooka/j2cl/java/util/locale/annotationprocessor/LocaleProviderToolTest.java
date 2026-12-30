@@ -39,11 +39,13 @@ public final class LocaleProviderToolTest implements ClassTesting<LocaleProvider
 
     @Test
     public void testEncodeENAU() throws Exception {
-        this.generateAndCheck("EN-AU",
+        this.generateAndCheck(
+            "EN-AU",
             "// en-AU               language=en         country=AU          variant=            script=             encoded=en-AU,en,AU\n" +
                 "\n" +
                 "\n" +
-                "1,en-AU\\,en\\,AU");
+                "1,\"en-AU,en,AU\""
+        );
     }
 
     @Test
@@ -60,7 +62,7 @@ public final class LocaleProviderToolTest implements ClassTesting<LocaleProvider
                 "// de-LU               language=de         country=LU          variant=            script=             encoded=de-LU,de,LU\n" +
                 "\n" +
                 "\n" +
-                "8,de,de-AT\\,de\\,AT,de-BE\\,de\\,BE,de-CH\\,de\\,CH,de-DE\\,de\\,DE,de-IT\\,de\\,IT,de-LI\\,de\\,LI,de-LU\\,de\\,LU"
+                "8,de,\"de-AT,de,AT\",\"de-BE,de,BE\",\"de-CH,de,CH\",\"de-DE,de,DE\",\"de-IT,de,IT\",\"de-LI,de,LI\",\"de-LU,de,LU\""
         );
     }
 
